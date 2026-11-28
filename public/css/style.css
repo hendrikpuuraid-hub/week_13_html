@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Iosevka+Charon+Mono:wght@300;400;500;700&family=JetBrains+Mono:wght@100..800&display=swap');
+
+:root {
+    --primary-color: #000000;
+    --bg-dark: #1e1e1e;
+    --teal: #00a99d;
+    --panel: #005b7f;
+    --body-font: 'JetBrains Mono', 'Iosevka Charon Mono', monospace;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-dark);
+    font-family: var(--body-font);
+    color: var(--primary-color);
+}
+
+.container {
+    width: 60%;
+    max-width: 900px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 16px;
+    background-color: var(--teal);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+header.profile {
+    background-color: var(--panel);
+    padding: 24px 32px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: start;
+    gap: 24px;
+}
+
+.profile_info h1 {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+}
+
+.amet {
+    font-family: 'Instrument Sans', sans-serif;
+    font-weight: 700;
+    margin-bottom: 36px;
+}
+
+.asukoht {
+    margin-bottom: 28px;
+}
+
+.contact {
+    display: flex;
+    gap: 48px;
+    font-size: 0.85rem;
+}
+
+.profile_photo {
+    width: 112px;
+    height: 118px;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.row {
+    background-color: var(--panel);
+    padding: 28px 32px 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    min-height: 190px;
+}
+
+.row:last-child {
+    min-height: 210px;
+}
+
+h2 {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style: none;
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+li {
+    margin-bottom: 28px;
+}
+
+@media (max-width: 481px) {
+    .container {
+        padding: 10px;
+        gap: 8px;
+    }
+
+    main {
+        gap: 8px;
+    }
+
+    header.profile {
+        grid-template-columns: 1fr;
+        padding: 20px;
+        gap: 16px;
+    }
+
+    /* foto tuleb mobiilis nime kohale */
+    .profile_photo {
+        order: -1;
+        width: 100px;
+        height: 105px;
+    }
+
+    .amet,
+    .asukoht {
+        margin-bottom: 20px;
+    }
+
+    .contact {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .contact p {
+        overflow-wrap: anywhere;
+    }
+
+    /* kaks veergu muutuvad üheks */
+    .row,
+    .row:last-child {
+        grid-template-columns: 1fr;
+        padding: 20px;
+        gap: 24px;
+        min-height: auto;
+    }
+
+    h2 {
+        font-size: 1.15rem;
+        margin-bottom: 14px;
+    }
+
+    li {
+        margin-bottom: 18px;
+    }
+}
